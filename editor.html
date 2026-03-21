@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: sans-serif; padding: 20px; background: #f4f4f9; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; }
+        .card { background: white; padding: 10px; border-radius: 8px; border: 1px solid #ddd; text-align: center; }
+        .dots { display: flex; align-items: flex-end; justify-content: center; gap: 2px; height: 60px; margin-bottom: 10px; }
+        .col { display: flex; flex-direction: column-reverse; gap: 1px; }
+        .d { width: 8px; height: 8px; background: #3498db; border-radius: 50%; }
+        input { width: 40px; text-align: center; }
+    </style>
+</head>
+<body>
+    <h1>Разметка частотности фигур (1-5)</h1>
+    <button onclick="download()">Скачать финальный JSON</button><br><br>
+    <div class="grid" id="container"></div>
+
+    <script>
+        const shapes = ["aakaa", "bkb", "aaaiaaa", "abiba", "baiab", "cic", "aaaagaaaa", "aabgbaa", "abagaba", "acgca", "baagaab", "bbgbb", "cagac", "dgd", "aaaaaeaaaaa", "aaabebaaa", "aabaeabaa", "aacecaa", "abaaeaaba", "abbebba", "acaeaca", "adeda", "baaaeaaab", "babebab", "bbaeabb", "bcecb", "caaeaac", "cbebc", "daead", "eee", "aaaaaacaaaaaa", "aaaabcbaaaa", "aaabacabaaa", "aaacccaaa", "aabaacaabaa", "aabbcbbaa", "aacacacaa", "aadcdaa", "abaaacaaaba", "ababcbaba", "abbacabba", "abcccba", "acaacaaca", "acbcbca", "adacada", "aecea", "baaaacaaaab", "baabcbaab", "babacabab", "bacccab", "bbaacaabb", "bbbcbbb", "bcacacb", "bdcdb", "caaacaaac", "cabcbac", "cbacabc", "ccccc", "daacaad", "dbcbd", "eacae", "fcf", "aaaaaaaaaaaaaaa", "aaaaababaaaaa", "aaaabaaabaaaa", "aaaacacaaaa", "aaabaaaaabaaa", "aaabbabbaaa", "aaacaaacaaa", "aaadadaaa", "aabaaaaaaabaa", "aababababaa", "aabbaaabbaa", "aabcacbaa", "aacaaaaacaa", "aacbabcaa", "aadaaadaa", "aaeaeaa", "abaaaaaaaaaba", "abaababaaba", "ababaaababa", "abacacaba", "abbaaaaabba", "abbbabbba", "abcaaacba", "abdadba", "acaaaaaaaca", "acababaca", "acbaaabca", "accacca", "adaaaaada", "adbabda", "aeaaaea", "afafa", "baaaaaaaaaaab", "baaababaaab", "baabaaabaab", "baacacaab", "babaaaaabab", "babbabbab", "bacaaacab", "badadab", "bbaaaaaaabb", "bbabababb", "bbbaaabbb", "bbcacbb", "bcaaaaacb", "bcbabcb", "bdaaadb", "beaeb", "caaaaaaaaac", "caababaac", "cabaaabac", "cacacac", "cbaaaaabc", "cbbabbc", "ccaaacc", "cdadc", "daaaaaaad", "dababad", "dbaaabd", "dcacd", "eaaaaae", "ebabe", "faaaf", "gag"];
+        const container = document.getElementById('container');
+        
+        shapes.forEach((s, index) => {
+            const card = document.createElement('div');
+            card.className = 'card';
+            let dotsHtml = '<div class="dots">';
+            [...s].forEach(char => {
+                dotsHtml += '<div class="col">';
+                for(let i=0; i < (char.charCodeAt(0)-96); i++) dotsHtml += '<div class="d"></div>';
+                dotsHtml += '</div>';
+            });
+            dotsHtml += '</div>';
+            
+            card.innerHTML = dotsHtml + `<div><code>${s}</code></div>` + 
+                             `<input type="number" id="freq-${index}" min="1" max="5" value="3">`;
+            container.appendChild(card);
+        });
+
+        function download() {
+            const result = shapes.map((s, i) => ({
+                shape: s,
+                frequency: parseInt(document.getElementById('freq-'+i).value)
+            }));
+            const blob = new Blob([JSON.stringify(result, null, 4)], {type: 'application/json'});
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = 'shapes_with_frequency.json';
+            a.click();
+        }
+    </script>
+</body>
+</html>

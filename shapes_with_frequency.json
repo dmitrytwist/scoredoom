@@ -1,0 +1,506 @@
+[
+    {
+        "shape": "aakaa",
+        "frequency": 1
+    },
+    {
+        "shape": "bkb",
+        "frequency": 1
+    },
+    {
+        "shape": "aaaiaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "abiba",
+        "frequency": 3
+    },
+    {
+        "shape": "baiab",
+        "frequency": 2
+    },
+    {
+        "shape": "cic",
+        "frequency": 3
+    },
+    {
+        "shape": "aaaagaaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aabgbaa",
+        "frequency": 2
+    },
+    {
+        "shape": "abagaba",
+        "frequency": 2
+    },
+    {
+        "shape": "acgca",
+        "frequency": 4
+    },
+    {
+        "shape": "baagaab",
+        "frequency": 2
+    },
+    {
+        "shape": "bbgbb",
+        "frequency": 5
+    },
+    {
+        "shape": "cagac",
+        "frequency": 4
+    },
+    {
+        "shape": "dgd",
+        "frequency": 5
+    },
+    {
+        "shape": "aaaaaeaaaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aaabebaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aabaeabaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aacecaa",
+        "frequency": 3
+    },
+    {
+        "shape": "abaaeaaba",
+        "frequency": 1
+    },
+    {
+        "shape": "abbebba",
+        "frequency": 5
+    },
+    {
+        "shape": "acaeaca",
+        "frequency": 3
+    },
+    {
+        "shape": "adeda",
+        "frequency": 5
+    },
+    {
+        "shape": "baaaeaaab",
+        "frequency": 1
+    },
+    {
+        "shape": "babebab",
+        "frequency": 4
+    },
+    {
+        "shape": "bbaeabb",
+        "frequency": 4
+    },
+    {
+        "shape": "bcecb",
+        "frequency": 5
+    },
+    {
+        "shape": "caaeaac",
+        "frequency": 2
+    },
+    {
+        "shape": "cbebc",
+        "frequency": 5
+    },
+    {
+        "shape": "daead",
+        "frequency": 4
+    },
+    {
+        "shape": "eee",
+        "frequency": 5
+    },
+    {
+        "shape": "aaaaaacaaaaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aaaabcbaaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aaabacabaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aaacccaaa",
+        "frequency": 2
+    },
+    {
+        "shape": "aabaacaabaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aabbcbbaa",
+        "frequency": 3
+    },
+    {
+        "shape": "aacacacaa",
+        "frequency": 2
+    },
+    {
+        "shape": "aadcdaa",
+        "frequency": 3
+    },
+    {
+        "shape": "abaaacaaaba",
+        "frequency": 1
+    },
+    {
+        "shape": "ababcbaba",
+        "frequency": 3
+    },
+    {
+        "shape": "abbacabba",
+        "frequency": 3
+    },
+    {
+        "shape": "abcccba",
+        "frequency": 4
+    },
+    {
+        "shape": "acaacaaca",
+        "frequency": 2
+    },
+    {
+        "shape": "acbcbca",
+        "frequency": 5
+    },
+    {
+        "shape": "adacada",
+        "frequency": 2
+    },
+    {
+        "shape": "aecea",
+        "frequency": 5
+    },
+    {
+        "shape": "baaaacaaaab",
+        "frequency": 1
+    },
+    {
+        "shape": "baabcbaab",
+        "frequency": 2
+    },
+    {
+        "shape": "babacabab",
+        "frequency": 2
+    },
+    {
+        "shape": "bacccab",
+        "frequency": 4
+    },
+    {
+        "shape": "bbaacaabb",
+        "frequency": 2
+    },
+    {
+        "shape": "bbbcbbb",
+        "frequency": 5
+    },
+    {
+        "shape": "bcacacb",
+        "frequency": 5
+    },
+    {
+        "shape": "bdcdb",
+        "frequency": 5
+    },
+    {
+        "shape": "caaacaaac",
+        "frequency": 1
+    },
+    {
+        "shape": "cabcbac",
+        "frequency": 4
+    },
+    {
+        "shape": "cbacabc",
+        "frequency": 4
+    },
+    {
+        "shape": "ccccc",
+        "frequency": 5
+    },
+    {
+        "shape": "daacaad",
+        "frequency": 2
+    },
+    {
+        "shape": "dbcbd",
+        "frequency": 5
+    },
+    {
+        "shape": "eacae",
+        "frequency": 3
+    },
+    {
+        "shape": "fcf",
+        "frequency": 4
+    },
+    {
+        "shape": "aaaaaaaaaaaaaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aaaaababaaaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aaaabaaabaaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aaaacacaaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aaabaaaaabaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aaabbabbaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aaacaaacaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aaadadaaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aabaaaaaaabaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aababababaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aabbaaabbaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aabcacbaa",
+        "frequency": 2
+    },
+    {
+        "shape": "aacaaaaacaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aacbabcaa",
+        "frequency": 2
+    },
+    {
+        "shape": "aadaaadaa",
+        "frequency": 1
+    },
+    {
+        "shape": "aaeaeaa",
+        "frequency": 1
+    },
+    {
+        "shape": "abaaaaaaaaaba",
+        "frequency": 1
+    },
+    {
+        "shape": "abaababaaba",
+        "frequency": 1
+    },
+    {
+        "shape": "ababaaababa",
+        "frequency": 1
+    },
+    {
+        "shape": "abacacaba",
+        "frequency": 2
+    },
+    {
+        "shape": "abbaaaaabba",
+        "frequency": 1
+    },
+    {
+        "shape": "abbbabbba",
+        "frequency": 3
+    },
+    {
+        "shape": "abcaaacba",
+        "frequency": 3
+    },
+    {
+        "shape": "abdadba",
+        "frequency": 4
+    },
+    {
+        "shape": "acaaaaaaaca",
+        "frequency": 1
+    },
+    {
+        "shape": "acababaca",
+        "frequency": 1
+    },
+    {
+        "shape": "acbaaabca",
+        "frequency": 1
+    },
+    {
+        "shape": "accacca",
+        "frequency": 4
+    },
+    {
+        "shape": "adaaaaada",
+        "frequency": 1
+    },
+    {
+        "shape": "adbabda",
+        "frequency": 2
+    },
+    {
+        "shape": "aeaaaea",
+        "frequency": 1
+    },
+    {
+        "shape": "afafa",
+        "frequency": 2
+    },
+    {
+        "shape": "baaaaaaaaaaab",
+        "frequency": 1
+    },
+    {
+        "shape": "baaababaaab",
+        "frequency": 1
+    },
+    {
+        "shape": "baabaaabaab",
+        "frequency": 1
+    },
+    {
+        "shape": "baacacaab",
+        "frequency": 1
+    },
+    {
+        "shape": "babaaaaabab",
+        "frequency": 1
+    },
+    {
+        "shape": "babbabbab",
+        "frequency": 2
+    },
+    {
+        "shape": "bacaaacab",
+        "frequency": 2
+    },
+    {
+        "shape": "badadab",
+        "frequency": 2
+    },
+    {
+        "shape": "bbaaaaaaabb",
+        "frequency": 1
+    },
+    {
+        "shape": "bbabababb",
+        "frequency": 3
+    },
+    {
+        "shape": "bbbaaabbb",
+        "frequency": 3
+    },
+    {
+        "shape": "bbcacbb",
+        "frequency": 5
+    },
+    {
+        "shape": "bcaaaaacb",
+        "frequency": 2
+    },
+    {
+        "shape": "bcbabcb",
+        "frequency": 5
+    },
+    {
+        "shape": "bdaaadb",
+        "frequency": 3
+    },
+    {
+        "shape": "beaeb",
+        "frequency": 5
+    },
+    {
+        "shape": "caaaaaaaaac",
+        "frequency": 1
+    },
+    {
+        "shape": "caababaac",
+        "frequency": 1
+    },
+    {
+        "shape": "cabaaabac",
+        "frequency": 1
+    },
+    {
+        "shape": "cacacac",
+        "frequency": 3
+    },
+    {
+        "shape": "cbaaaaabc",
+        "frequency": 1
+    },
+    {
+        "shape": "cbbabbc",
+        "frequency": 5
+    },
+    {
+        "shape": "ccaaacc",
+        "frequency": 4
+    },
+    {
+        "shape": "cdadc",
+        "frequency": 5
+    },
+    {
+        "shape": "daaaaaaad",
+        "frequency": 1
+    },
+    {
+        "shape": "dababad",
+        "frequency": 2
+    },
+    {
+        "shape": "dbaaabd",
+        "frequency": 2
+    },
+    {
+        "shape": "dcacd",
+        "frequency": 5
+    },
+    {
+        "shape": "eaaaaae",
+        "frequency": 1
+    },
+    {
+        "shape": "ebabe",
+        "frequency": 5
+    },
+    {
+        "shape": "faaaf",
+        "frequency": 1
+    },
+    {
+        "shape": "gag",
+        "frequency": 2
+    }
+]

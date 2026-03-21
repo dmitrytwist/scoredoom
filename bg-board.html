@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Board backgammon</title>
+
+</head>
+<body>
+<div id="bg-board" style="height: 400px;">
+    <svg version="1.1" xmlns="http://www.w3.org/2000/svg" style="max-height: 100%" viewBox="0 0 1100 730">
+        <rect id="canvas" x="0" y="0" width="1100" height="730" fill="rgba(153, 153, 153, 0)"></rect>
+        <rect id="border" x="55" y="25" width="930" height="680" fill="#2f2e2e"></rect>
+        <rect id="toplefttray" class="tray" x="65" y="35" width="60" height="200" fill="#a9b1ba"></rect>
+        <rect id="botlefttray" class="tray" x="65" y="495" width="60" height="200" fill="#a9b1ba"></rect>
+        <rect id="leftsurface" class="surface" x="130" y="35" width="360" height="660" fill="#a9b1ba"></rect>
+        <rect id="bar" x="495" y="35" width="50" height="660" fill="#2f2e2e"></rect>
+        <rect id="rightsurface" class="surface" x="550" y="35" width="360" height="660" fill="#a9b1ba"></rect>
+        <rect id="toprighttray" class="tray" x="915" y="35" width="60" height="200" fill="#a9b1ba"></rect>
+        <rect id="botrighttray" class="tray" x="915" y="495" width="60" height="200" fill="#a9b1ba"></rect>
+        <!-- points -->
+        <path d="M132 35 L188 35 160 297z" class="Point pointA" fill="#4c6477" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M192 35 L248 35 220 297z" class="Point pointB" fill="#ceccbf" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M252 35 L308 35 280 297z" class="Point pointA" fill="#4c6477" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M312 35 L368 35 340 297z" class="Point pointB" fill="#ceccbf" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M372 35 L428 35 400 297z" class="Point pointA" fill="#4c6477" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M432 35 L488 35 460 297z" class="Point pointB" fill="#ceccbf" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M552 35 L608 35 580 297z" class="Point pointA" fill="#4c6477" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M612 35 L668 35 640 297z" class="Point pointB" fill="#ceccbf" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M672 35 L728 35 700 297z" class="Point pointA" fill="#4c6477" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M732 35 L788 35 760 297z" class="Point pointB" fill="#ceccbf" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M792 35 L848 35 820 297z" class="Point pointA" fill="#4c6477" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M852 35 L908 35 880 297z" class="Point pointB" fill="#ceccbf" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M132 695 L188 695 160 433z" class="Point pointB" fill="#ceccbf" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M192 695 L248 695 220 433z" class="Point pointA" fill="#4c6477" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M252 695 L308 695 280 433z" class="Point pointB" fill="#ceccbf" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M312 695 L368 695 340 433z" class="Point pointA" fill="#4c6477" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M372 695 L428 695 400 433z" class="Point pointB" fill="#ceccbf" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M432 695 L488 695 460 433z" class="Point pointA" fill="#4c6477" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M552 695 L608 695 580 433z" class="Point pointB" fill="#ceccbf" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M612 695 L668 695 640 433z" class="Point pointA" fill="#4c6477" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M672 695 L728 695 700 433z" class="Point pointB" fill="#ceccbf" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M732 695 L788 695 760 433z" class="Point pointA" fill="#4c6477" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M792 695 L848 695 820 433z" class="Point pointB" fill="#ceccbf" stroke="#484848" style="stroke-width: 1px;"></path>
+        <path d="M852 695 L908 695 880 433z" class="Point pointA" fill="#4c6477" stroke="#484848" style="stroke-width: 1px;"></path>
+        <!-- end points -->
+        <!-- point number -->
+        <g id="top-numbers" class="pointNumbers" font-size="22" text-anchor="middle" font-family="arial" fill="#000000" style="text-shadow: none;">
+            <text x="160" y="20">13</text>
+            <text x="220" y="20">14</text>
+            <text x="280" y="20">15</text>
+            <text x="340" y="20">16</text>
+            <text x="400" y="20">17</text>
+            <text x="460" y="20">18</text>
+            <text x="580" y="20">19</text>
+            <text x="640" y="20">20</text>
+            <text x="700" y="20">21</text>
+            <text x="760" y="20">22</text>
+            <text x="820" y="20">23</text>
+            <text x="880" y="20">24</text>
+        </g>
+        <g id="bottom-numbers" class="pointNumbers" font-size="22" text-anchor="middle" font-family="arial" fill="#000000" style="text-shadow: none;">
+            <text x="160" y="729">12</text><text x="220" y="729">11</text><text x="280" y="729">10</text><text x="340" y="729">9</text><text x="400" y="729">8</text><text x="460" y="729">7</text><text x="580" y="729">6</text><text x="640" y="729">5</text><text x="700" y="729">4</text><text x="760" y="729">3</text><text x="820" y="729">2</text><text x="880" y="729">1</text>
+        </g>
+        <!-- end point number -->
+        <!-- pips -->
+        <text id="oppPipcount" x="1025" y="64" font-size="35" text-anchor="middle" font-family="sans-serif" fill="#000000" style="text-shadow: none;">167</text>
+        <text id="ourPipcount" x="1025" y="697" font-size="35" text-anchor="middle" font-family="sans-serif" fill="#000000" style="text-shadow: none;">167</text>
+        <!-- end pips -->
+        <!-- cube -->
+        <g id="cube0" class="cubes" x="495" y="340" style="visibility: visible; stroke-width: 2px; transform: matrix(1, 0, 0, 1, 495, 340);" fill="#ffffff" stroke="#484848" data-svg-origin="0 0">
+            <rect x="0" y="0" width="50" height="50" rx="7.142857142857143"></rect>
+            <text id="cube0Text" class="cubeTextColor" x="25" y="40" font-family="sans-serif" text-anchor="middle" fill="#000000" stroke="#000" style="stroke-width: 0px; font-size: 40px; text-shadow: none;">64</text>
+        </g>
+                
+        <!-- checkers -->
+        <g id="checker29" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 551, 37);">
+            <rect id="checkerCircle29" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect>
+            <text id="checkerText29" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text></g>
+        <g id="checker28" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 551, 97);">
+            <rect id="checkerCircle28" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect>
+            <text id="checkerText29" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text></g>
+        <g id="checker27" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 551, 157);">
+            <rect id="checkerCircle27" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect>
+            <text id="checkerText27" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text>
+        </g>
+        <g id="checker26" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 551, 217);">
+        <rect id="her-checker checkerCircle26" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect>
+            <text id="checkerText26" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text>
+        </g>
+
+        <g id="checker25" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 551, 277);">
+            <rect id="checkerCircle25" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect><text id="checkerText25" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text></g>
+<g id="checker14" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 551, 635);"><rect id="checkerCircle14" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText14" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+<g id="checker13" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 551, 575);"><rect id="checkerCircle13" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText13" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+<g id="checker12" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 551, 515);"><rect id="checkerCircle12" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText12" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+<g id="checker11" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 551, 455);"><rect id="checkerCircle11" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText11" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+<g id="checker10" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 551, 395);"><rect id="checkerCircle10" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText10" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+<g id="checker24" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 371, 37);"><rect id="checkerCircle24" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect><text id="checkerText24" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text></g>
+<g id="checker23" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 371, 97);"><rect id="checkerCircle23" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect><text id="checkerText23" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text></g>
+<g id="checker22" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 371, 157);"><rect id="checkerCircle22" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect><text id="checkerText22" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text></g>
+<g id="checker9" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 371, 635);"><rect id="checkerCircle9" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText9" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+<g id="checker8" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 371, 575);"><rect id="checkerCircle8" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText8" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+<g id="checker7" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 371, 515);"><rect id="checkerCircle7" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText7" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+<g id="checker21" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 851, 635);"><rect id="checkerCircle21" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect><text id="checkerText21" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text></g>
+<g id="checker20" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 851, 575);"><rect id="checkerCircle20" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect><text id="checkerText20" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text></g>
+<g id="checker19" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 131, 515);"><rect id="checkerCircle19" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect><text id="checkerText19" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text></g>
+<g id="checker18" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 131, 455);"><rect id="checkerCircle18" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect><text id="checkerText18" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text></g>
+<g id="checker17" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 131, 395);"><rect id="checkerCircle17" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect><text id="checkerText17" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text></g>
+<g id="checker6" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 851, 37);"><rect id="checkerCircle6" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText6" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+<g id="checker5" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 851, 97);"><rect id="checkerCircle5" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText5" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+<g id="checker4" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 131, 157);"><rect id="checkerCircle4" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText4" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+<g id="checker3" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 131, 217);"><rect id="checkerCircle3" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText3" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+<g id="checker2" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 131, 277);"><rect id="checkerCircle2" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText2" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+<g id="checker16" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 131, 635);"><rect id="checkerCircle16" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect><text id="checkerText16" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text></g>
+<g id="checker15" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 131, 575);"><rect id="checkerCircle15" class="oppchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(232, 25, 14, 0.9)" stroke="#630b06" style="stroke-width: 1px;"></rect><text id="checkerText15" class="oppcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#ffffff"></text></g>
+<g id="checker1" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 131, 37);"><rect id="checkerCircle1" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText1" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+<g id="checker0" x="0" y="0" data-svg-origin="0 0" style="transform: matrix(1, 0, 0, 1, 131, 97);"><rect id="checkerCircle0" class="ourchecker" x="0" y="0" rx="60" height="58" width="58" fill="rgb(236, 236, 236)" stroke="#000" style="stroke-width: 1px;"></rect><text id="checkerText0" class="ourcheckertext" x="29" y="40" text-anchor="middle" font-family="arial" font-size="30" fill="#000000"></text></g>
+
+    </svg>
+</div>
+
+
+</body>
+</html>
